@@ -4,7 +4,7 @@
 **Pickle 미니앱 브리지 없이 일반 웹 브라우저**(카톡 인앱 · iOS Safari · Android Chrome · 데스크톱)에서 열도록 만든 정적 배포 세트입니다.
 서버 로직·외부 요청·쿠키·분석 도구가 없고, 입력값(생년월일·질문 등)은 브라우저 밖으로 나가지 않습니다(localStorage만 사용).
 
-- 목표 주소(빌드 기준): `https://thguss.github.io/ppopgijeom/` — `canonical`, `og:url`, `og:image`, `robots.txt`, `sitemap.xml`이 이 주소 기준입니다.
+- 목표 주소(빌드 기준): `https://ppopgijeom.pages.dev/` — `canonical`, `og:url`, `og:image`, `robots.txt`, `sitemap.xml`이 이 주소 기준입니다.
 - 주소가 바뀌면 `SITE_URL=https://... python3 work/ppopgijeom_web/build_web.py`로 다시 빌드하세요(404의 돌아가기 링크도 SITE 경로에 맞춰 바뀝니다).
 
 ## 파일
